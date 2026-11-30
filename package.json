@@ -16,10 +16,10 @@
   "license": "MIT",
   "type": "commonjs",
   "dependencies": {
-    "chart.js": "^4.6.1",
+    "chart.js": "^4.6.2",
     "cytoscape": "^3.35.0",
     "cytoscape-dagre": "^4.1.0",
-    "marked": "^18.2.1"
+    "marked": "^18.3.0"
   },
   "devDependencies": {
     "jsdom": "^31.0.1",
