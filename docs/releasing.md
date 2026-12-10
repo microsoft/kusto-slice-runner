@@ -14,7 +14,7 @@ Windows packages built from source remain supported.
 
 1. Make sure the intended commit is on `main` and its CI checks are green.
 2. Choose an unused `vMAJOR.MINOR.PATCH` version.
-3. Open **Actions**, select **Kusto Slice Runner Release**, choose **Run
+3. Open **Actions**, select **KSR Release**, choose **Run
    workflow**, keep the branch set to `main`, and enter the version.
 
 The hosted workflow runs all quality gates, builds and smoke-tests both Windows

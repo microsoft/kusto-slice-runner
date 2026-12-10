@@ -1,7 +1,7 @@
 # Copyright (c) Microsoft Corporation.
 # Licensed under the MIT license.
 
-name: Kusto Slice Runner CI
+name: KSR CI
 
 on:
   push:

@@ -181,8 +181,8 @@ Windows visual acceptance check, not just a task-definition assertion.
 
 ## Create a GitHub Release
 
-Run the **Kusto Slice Runner Release** workflow from GitHub Actions with an
-unused `vMAJOR.MINOR.PATCH` version. The hosted workflow runs the quality gates,
+Run the **KSR Release** workflow from GitHub Actions with an unused
+`vMAJOR.MINOR.PATCH` version. The hosted workflow runs the quality gates,
 publishes and smoke-tests both Windows x64 packages, generates checksums and
 complete release notes, and creates a draft.
 
