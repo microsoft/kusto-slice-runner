@@ -385,7 +385,7 @@ function Select-WorkflowOwnedDraft {
     )
 
     if ($Drafts.Count -eq 0) {
-        throw "No workflow-owned Kusto Slice Runner draft release exists in '$Repository'. Run the Kusto Slice Runner Release workflow first."
+        throw "No workflow-owned Kusto Slice Runner draft release exists in '$Repository'. Run the KSR Release workflow first."
     }
     if ($Drafts.Count -gt 1) {
         $choices = $Drafts |

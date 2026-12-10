@@ -131,7 +131,7 @@ database.
 
 ## GitHub Release draft
 
-- Run **Kusto Slice Runner Release** from the Actions UI with an explicit unused
+- Run **KSR Release** from the Actions UI with an explicit unused
   `vMAJOR.MINOR.PATCH` version and the intended `main` commit.
 - Confirm all normal hosted quality gates passed.
 - Confirm both Windows x64 packages passed scheduler-disabled smoke tests:
