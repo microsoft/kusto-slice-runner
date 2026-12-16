@@ -7,6 +7,10 @@ Kusto is contacted for job execution, automatic command-statistics collection in
 execution-enabled instances, and explicitly requested lineage resolution.
 Performance reporting itself reads SQLite only.
 
+For a possible future design, see
+[Exploring Azure hosting for teams](azure-team-hosting.md). It is not a
+supported deployment mode.
+
 ## Components
 
 | Component                            | Project                                                                                    | Responsibility                                                                                                                                                                                                                                                                                                                                            |
