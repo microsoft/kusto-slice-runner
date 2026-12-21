@@ -19,11 +19,11 @@
     "chart.js": "^4.6.3",
     "cytoscape": "^3.35.1",
     "cytoscape-dagre": "^4.1.0",
-    "marked": "^18.4.1"
+    "marked": "^18.4.2"
   },
   "devDependencies": {
-    "jsdom": "^31.2.0",
-    "playwright": "1.66.0",
-    "prettier": "3.10.2"
+    "jsdom": "^31.3.0",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3"
   }
 }
