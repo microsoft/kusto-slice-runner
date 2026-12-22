@@ -14,7 +14,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.Azure.Kusto.Data" Version="14.2.4" />
     <!-- Override the vulnerable version pulled in by the Kusto SDK (GHSA-jhxf-6qff-p2jg). -->
-    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
   </ItemGroup>
 
   <PropertyGroup>
